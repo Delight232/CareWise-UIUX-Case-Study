@@ -21,10 +21,15 @@ CareWise provides a centralised dashboard for monitoring healthcare resources, t
 
 Key Features
 
+Implemented in the Figma Prototype
+
 - Dashboard: Overview of healthcare resource performance and operational indicators.
 - Inventory Management: Monitoring of essential medical supplies.
 - Expiry Tracking: Identification of supplies approaching their expiry dates.
-- AI Assistant: Simulated AI-assisted insights and recommendations.
+
+Planned Features
+
+- AI Assistant: AI-assisted insights and recommendations.
 - Procurement Management: Support for informed purchasing decisions.
 - Sustainability Dashboard: Monitoring of resource efficiency and waste-related indicators.
 
